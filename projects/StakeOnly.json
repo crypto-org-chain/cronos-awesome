@@ -1,0 +1,10 @@
+{
+    "project": {
+        "name": "Stake-Only",
+        "category": ["Infrastructure", "Yield Optimiser"],
+        "logo": "https://stake-only.org/frontend/images/ico/apple-touch-icon.png",
+        "description": "A Cronos POS validator by Kcalb Ltd. Delegated CRO compounds daily, and an optional Loyalty Program turns participation, holdings and seniority into daily token airdrops.",
+        "link": "https://stake-only.org",
+        "twitter": "https://twitter.com/inolahapp"
+    }
+}
